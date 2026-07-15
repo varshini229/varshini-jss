@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+      <style>
+        .bg{
+    background-color:rgb(187, 235, 240);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;   
+    align-items: center;       
+    height: 100vh;             
+    margin: 0;
+}
+
+.text{
+    color: white;
+    margin-bottom: 20px;
+}
+.arrow{
+    width: 50px;
+    position: absolute;            
+    right: 10px;
+    bottom: 40px;        
+}
+
+.box{
+    height:300px;
+    width: 800px;
+    background-color:pink;
+    border:4px solid white;
+    display: flex;              
+    flex-direction: column;     
+    justify-content: center;    
+    align-items: center;        
+    color:black;                
+    font-size: 20px;           
+    font-weight: bold; 
+    position:relative;
+    overflow: hidden;   
+}
+
+ 
+</style>
+</head>
+
+    <body class="bg">
+    <h2 class="text"> Arrow Dodge Game</h2>
+    <div class="box">GAME OVER<br><br>Press R to Start<br>
+            <img src="cartoo.png" id="osho" style="position:absolute; left:20px; top:180px; width:70px;">
+            <img src="arrow-removebg-preview.png" class="arrow" id="arrow">
+
+    </div>
+    <script src="./gameback.js"></script>
+</body>
+</html>
